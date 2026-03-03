@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saniya World ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="fade"></div>
+
+<audio id="bgMusic" loop>
+<source src="assets/music/perfect.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="voiceMessage">
+<source src="assets/voice/message.mp3" type="audio/mpeg">
+</audio>
+
+<section id="unlock">
+<h2>Touch to Enter Our Universe ❤️</h2>
+<div id="fingerprint">👆</div>
+</section>
+
+<section id="main" class="hidden">
+
+<h1>Welcome Saniya 💖</h1>
+<p id="days"></p>
+<p id="countdown"></p>
+
+<button onclick="toggleMusic()">Music 🎵</button>
+<button onclick="playVoice()">Play My Voice 🎙</button>
+
+<h2>Our Memories 📸</h2>
+<div class="slider">
+<img src="assets/photos/photo1.jpg">
+<img src="assets/photos/photo2.jpg">
+<img src="assets/photos/photo3.jpg">
+</div>
+
+<h2>Mini Games 🎮</h2>
+<button onclick="startCatch()">Heart Catch</button>
+<button onclick="loveQuiz()">Love Quiz</button>
+<button onclick="memoryGame()">Memory Game</button>
+
+<h2>Final Question 💍</h2>
+<button class="yes" onclick="proposal()">Yes Forever</button>
+<button class="no" id="noBtn">No</button>
+
+<div id="finalMsg" class="hidden">
+From 24-11-2025 till infinity ♾️  
+Will you marry me one day? 💍❤️
+</div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
